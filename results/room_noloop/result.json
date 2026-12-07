@@ -1,0 +1,17 @@
+{
+ "frames": 600,
+ "tracked": 592,
+ "keyframes": 55,
+ "points": 11430,
+ "loops": [],
+ "seconds": 198.4,
+ "fps": 3.02,
+ "lost": 0,
+ "ate": {
+  "rmse_m": 1.394369472265437,
+  "max_m": 3.23506139320478,
+  "path_length_m": 14.790227153948042,
+  "rmse_percent_of_path": 9.427640682944007,
+  "frames": 592
+ }
+}
